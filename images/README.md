@@ -18,5 +18,6 @@ Upload your photos here using these exact file names. Any photo not uploaded is 
 | stand-cad.png | Lightstick stand in Fusion 360 |
 | caratbong-cad.png | Caratbong in Fusion 360 |
 | caratbong-assembled.jpg | Assembled Caratbong |
+| fibre-optic-printed.jpg | 3D printed fibre optic cable model |
 
 Also upload your résumé to the repository root as `resume.pdf` so the "Résumé" link works.
