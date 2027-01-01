@@ -10,23 +10,27 @@
 <body>
 
   <header class="hero">
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="resume.pdf" target="_blank" rel="noopener">Résumé</a>
-    </nav>
-    <h1>Milo Yong</h1>
-    <p class="subtitle">Mechanical Engineering Student at the University of Waterloo</p>
-    <p class="subtitle">US Citizen and Canadian Permanent Resident</p>
-    <p class="contact">
-      <a href="mailto:yongm2008@gmail.com">yongm2008@gmail.com</a>
-      <span aria-hidden="true">·</span>
-      <a href="https://www.linkedin.com/in/milo-yong" target="_blank" rel="noopener">LinkedIn</a>
-    </p>
+    <div class="hero-inner">
+      <div>
+        <h1>Milo Yong</h1>
+        <p class="subtitle">Mechanical Engineering Student at the University of Waterloo</p>
+        <p class="subtitle">US Citizen and Canadian Permanent Resident</p>
+      </div>
+      <p class="contact">
+        <a href="mailto:yongm2008@gmail.com">yongm2008@gmail.com</a>
+        <a href="https://www.linkedin.com/in/milo-yong" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+      </p>
+    </div>
   </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+  </nav>
 
   <main>
 
@@ -100,6 +104,9 @@
         <ul>
           <li>Designed a 3D model of a fibre optic cable to visualize its structure and light transmission</li>
         </ul>
+        <div class="gallery">
+          <figure><img src="images/fibre-optic-printed.jpg" alt="3D printed fibre optic cable model" loading="lazy"><figcaption>3D Printed Model</figcaption></figure>
+        </div>
       </article>
     </section>
 
@@ -194,7 +201,7 @@
   </main>
 
   <footer>
-    <p>© Milo Yong · <a href="mailto:yongm2008@gmail.com">yongm2008@gmail.com</a></p>
+    <p>© 2027 Milo Yong</p>
   </footer>
 
   <script>
