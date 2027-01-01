@@ -44,28 +44,26 @@ a { color: var(--navy); }
 }
 .contact {
   margin: 0;
-  display: grid;
-  grid-template-columns: auto auto;
-  gap: 0.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
 }
-.contact .btn { justify-content: center; }
-.contact .btn:first-child { grid-column: 1 / -1; }
 .btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
-  padding: 0.35rem 0.75rem;
-  border: 1.5px solid var(--navy);
+  gap: 0.3rem;
+  padding: 0.15rem 0.55rem;
+  border: 1px solid var(--navy);
   border-radius: 999px;
   background: #fff;
   color: var(--navy);
-  font-size: 0.85rem;
+  font-size: 0.78rem;
   font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
   transition: background 0.15s, color 0.15s;
 }
-.btn svg { width: 1rem; height: 1rem; fill: currentColor; }
+.btn svg { width: 0.8rem; height: 0.8rem; fill: currentColor; }
 .btn:hover, .btn-primary { background: var(--navy); color: #fff; }
 .btn-primary:hover { background: #0f2a45; }
 
